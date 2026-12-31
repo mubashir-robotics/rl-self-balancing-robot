@@ -1,0 +1,16 @@
+# Python / Jupyter cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Training logs, checkpoints, and exported weights
+02-balance-bot-with-ppo/runs/
+03-command-conditioning/runs/
+*.cleanrl_model
+*.pt
+*.pth
+*.onnx
+
+# Pending folders (remove line as you finish each stage)
+03-command-conditioning/
